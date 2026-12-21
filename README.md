@@ -1,5 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
-[Competition on make.fun](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+[![make.fun](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/xtractea/houseplant-1221/rank.svg)
+![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/xtractea/houseplant-1221/reward.svg)
 # One Line From a Houseplant That Has Given Up
 
 One English line (1–160 characters) from a houseplant that has given up on its owner, the watering schedule, and the windowsill.
